@@ -8,3 +8,7 @@ personal:
 <img width="1124" height="619" alt="image" src="https://github.com/user-attachments/assets/30a733b5-0788-4e5d-86a7-dbd9dcf50c70" />
 professional:
 (in construction)
+
+everything else is sadly in construction
+
+time spent= 11 ish hours
