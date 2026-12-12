@@ -256,7 +256,7 @@ header h5 {
 }
 
 .boxes>div {
-    background-color: rgba(255, 255, 255, 54, 15);
+    background-color: rgba(255, 255, 255, 0.15);
     border: 3px solid #ffffff;
     border-radius: 4px;
     padding: 20px;
@@ -265,7 +265,7 @@ header h5 {
 }
 
 .boxes>div:hover {
-    background-color: rgba(255, 255, 255 0.25);
+    background-color: rgba(255, 255, 255, 0.25);
     transform: translateY(-2px);
     box-shadow: 6px 6px 0px rgba(255, 73, 73, 0.5);
 }

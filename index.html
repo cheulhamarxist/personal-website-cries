@@ -1,86 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewpoint" content="width=device-width, initial-scale=1.0" />
+    <title>Website</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 70px;
+      }
+      a {
+        width: 150px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid black;
+        text-decoration: none;
+        color: black;
+      }
+      a:hover {
+        background-color: #f0f0f0;
+      }
+    </style>
+  </head>
 
-<head>
-    <meta charset="UTF-8">
-    <title>About me</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
-
-<body>
-
-    <nav class="navbar">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="etc.html">Etc</a></li>
-        </ul>
-    </nav>
-
-    <header>
-        <h1>Hi! I'm Sarah </h1>
-        <h1>(&#44;&#44;&gt;ヮ&lt;&#44;&#44;)</h1>
-        <h5>Sponsored by antidepressants</h5>
-
-        <button id="music-btn" class="play-btn">
-            Play
-        </button>
-    </header>
-
-    <audio id="bg-music" src="justmonica.mp3" loop></audio>
-
-    <div class="boxes">
-
-        <div class="projects">
-            <a href="project.html">
-                <h2>My projects</h2>
-            </a>
-        </div>
-
-        <div class="likes">
-            <a href="likes.html">
-                <h2>Stuff I like</h2>
-            </a>
-        </div>
-
-        <div>
-            <h2>Other</h2>
-        </div>
-
-    </div>
-
-    <section class="aboutme">
-        <div class="pixel-box">
-            <h1>Sarah</h1>
-            <p></p>
-        </div>
-        <h1>Me in 10 minutes!</h1>
-        <p>My name is Sarah :D ! I'm a high school senior in <a href="https://en.wikipedia.org/wiki/Ottawa"
-                target="_blank">Ottawa!</a>
-            I love pink (you may have noticed), bunnies and my boyfriend (˶˃ ᵕ ˂˶)
-            I'm Amazigh, an ethnic group of North Africa (Generally known as "Berber" to people outside the region)
-            As of now, I am currently learning Web Development and also have some Game Dev projects on the side!
-
-        </p>
-    </section>
-
-    <div class="background">
-        <ul class="hearts">
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </div>
-
-    <footer class="footer">
-        <p><span class="plswork">© </span> 2026 Sarah</p>
-    </footer>
-</body>
-
+  <body>
+    <a href="personal.html">About me</a>
+    <a href="professional.html">Professional</a>
+  </body>
 </html>
